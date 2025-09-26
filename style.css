@@ -1,0 +1,119 @@
+.desktop {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .rectangle {
+  top: 19px;
+  left: 252px;
+  width: 936px;
+  height: 286px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .img {
+  top: 407px;
+  left: 0;
+  width: 303px;
+  height: 352px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 817px;
+  left: 47px;
+  width: 173px;
+  font-family: "Inter-SemiBold Italic", Helvetica;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .rectangle-2 {
+  top: 457px;
+  left: 303px;
+  width: 302px;
+  height: 293px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 825px;
+  left: 370px;
+  font-family: "Inter-SemiBold Italic", Helvetica;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-3 {
+  top: 449px;
+  left: 666px;
+  width: 285px;
+  height: 301px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 830px;
+  left: 740px;
+  font-family: "Inter-SemiBold Italic", Helvetica;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-4 {
+  top: 460px;
+  left: 1043px;
+  width: 290px;
+  height: 299px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 825px;
+  left: 1116px;
+  font-family: "Inter-SemiBold Italic", Helvetica;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .p {
+  position: absolute;
+  top: 943px;
+  left: 336px;
+  font-family: "Inter-SemiBold Italic", Helvetica;
+  font-weight: 600;
+  font-style: italic;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
